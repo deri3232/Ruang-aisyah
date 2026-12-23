@@ -1,0 +1,15 @@
+RUANG AISYAH - PAKET WEB APP
+
+PENTING:
+- Paket ini adalah prototipe. Fitur chat masih balasan contoh, bukan AI sungguhan.
+- Data catatan tersimpan di browser perangkat ini. Jangan gunakan untuk rahasia sensitif.
+- Agar bisa dipasang seperti aplikasi Android, file harus diunggah ke hosting HTTPS.
+
+CARA UMUM:
+1. Unggah seluruh isi folder ini ke hosting statis HTTPS (misalnya GitHub Pages atau layanan hosting statis lain).
+2. Buka alamat HTTPS situs itu di Chrome pada Redmi A5.
+3. Buka menu tiga titik Chrome.
+4. Pilih "Tambahkan ke layar utama" atau "Instal aplikasi" jika tersedia.
+5. Ikuti petunjuk di layar.
+
+Jangan membagikan PIN atau catatan pribadi. PIN prototipe ini hanya pengunci sederhana di browser, bukan sistem keamanan kuat.
