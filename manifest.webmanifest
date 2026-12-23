@@ -1,0 +1,13 @@
+{
+  "name": "Ruang Aisyah",
+  "short_name": "Aisyah",
+  "description": "Ruang pribadi untuk bercerita dan menulis catatan harian.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8e9ed",
+  "theme_color": "#24384d",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
